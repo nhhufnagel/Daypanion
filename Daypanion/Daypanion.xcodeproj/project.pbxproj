@@ -1,0 +1,363 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A001  /* DaypanionApp.swift in Sources */       = {isa = PBXBuildFile; fileRef = F001; };
+		A002  /* Extensions.swift in Sources */         = {isa = PBXBuildFile; fileRef = F002; };
+		A003  /* DesignSystem.swift in Sources */       = {isa = PBXBuildFile; fileRef = F003; };
+		A003A /* AppState.swift in Sources */           = {isa = PBXBuildFile; fileRef = F003A; };
+		A003B /* NotificationManager.swift in Sources */= {isa = PBXBuildFile; fileRef = F003B; };
+		A003C /* WatchSessionManager.swift in Sources */= {isa = PBXBuildFile; fileRef = F003C; };
+		A004  /* Habit.swift in Sources */              = {isa = PBXBuildFile; fileRef = F004; };
+		A005  /* HabitStore.swift in Sources */         = {isa = PBXBuildFile; fileRef = F005; };
+		A006  /* ContentView.swift in Sources */        = {isa = PBXBuildFile; fileRef = F006; };
+		A007  /* TodayView.swift in Sources */          = {isa = PBXBuildFile; fileRef = F007; };
+		A008  /* WeekView.swift in Sources */           = {isa = PBXBuildFile; fileRef = F008; };
+		A009  /* MonthView.swift in Sources */          = {isa = PBXBuildFile; fileRef = F009; };
+		A010  /* RadialTrackerView.swift in Sources */  = {isa = PBXBuildFile; fileRef = F010; };
+		A011  /* HabitDetailView.swift in Sources */    = {isa = PBXBuildFile; fileRef = F011; };
+		A012  /* MeView.swift in Sources */             = {isa = PBXBuildFile; fileRef = F012; };
+		A012B /* ManageHabitsView.swift in Sources */   = {isa = PBXBuildFile; fileRef = F012B; };
+		A012C /* InsightsView.swift in Sources */       = {isa = PBXBuildFile; fileRef = F012C; };
+		A013  /* AddHabitView.swift in Sources */       = {isa = PBXBuildFile; fileRef = F013; };
+		A014  /* Assets.xcassets in Resources */        = {isa = PBXBuildFile; fileRef = F014; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F001  /* DaypanionApp.swift */       = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaypanionApp.swift;        sourceTree = "<group>"; };
+		F002  /* Extensions.swift */         = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift;          sourceTree = "<group>"; };
+		F003  /* DesignSystem.swift */       = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift;        sourceTree = "<group>"; };
+		F003A /* AppState.swift */           = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift;            sourceTree = "<group>"; };
+		F003B /* NotificationManager.swift */= {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		F003C /* WatchSessionManager.swift */= {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionManager.swift; sourceTree = "<group>"; };
+		F004  /* Habit.swift */              = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Habit.swift;               sourceTree = "<group>"; };
+		F005  /* HabitStore.swift */         = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitStore.swift;          sourceTree = "<group>"; };
+		F006  /* ContentView.swift */        = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift;         sourceTree = "<group>"; };
+		F007  /* TodayView.swift */          = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift;           sourceTree = "<group>"; };
+		F008  /* WeekView.swift */           = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekView.swift;            sourceTree = "<group>"; };
+		F009  /* MonthView.swift */          = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthView.swift;           sourceTree = "<group>"; };
+		F010  /* RadialTrackerView.swift */  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadialTrackerView.swift;   sourceTree = "<group>"; };
+		F011  /* HabitDetailView.swift */    = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitDetailView.swift;     sourceTree = "<group>"; };
+		F012  /* MeView.swift */             = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeView.swift;              sourceTree = "<group>"; };
+		F012B /* ManageHabitsView.swift */   = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManageHabitsView.swift;    sourceTree = "<group>"; };
+		F012C /* InsightsView.swift */       = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift;        sourceTree = "<group>"; };
+		F013  /* AddHabitView.swift */       = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddHabitView.swift;        sourceTree = "<group>"; };
+		F014  /* Assets.xcassets */          = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets;        sourceTree = "<group>"; };
+		FAPP  /* Daypanion.app */            = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Daypanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PH02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GRP0 = {
+			isa = PBXGroup;
+			children = (
+				GRP1 /* Daypanion */,
+				GRPP /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GRP1 /* Daypanion */ = {
+			isa = PBXGroup;
+			children = (
+				GRPA /* App */,
+				GRPM /* Models */,
+				GRPV /* Views */,
+				GRPR /* Resources */,
+			);
+			path = Daypanion;
+			sourceTree = "<group>";
+		};
+		GRPA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F001  /* DaypanionApp.swift */,
+				F002  /* Extensions.swift */,
+				F003  /* DesignSystem.swift */,
+				F003A /* AppState.swift */,
+				F003B /* NotificationManager.swift */,
+				F003C /* WatchSessionManager.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		GRPM /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F004 /* Habit.swift */,
+				F005 /* HabitStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GRPP /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAPP /* Daypanion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GRPR /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F014 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		GRPV /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F006  /* ContentView.swift */,
+				F007  /* TodayView.swift */,
+				F008  /* WeekView.swift */,
+				F009  /* MonthView.swift */,
+				F010  /* RadialTrackerView.swift */,
+				F011  /* HabitDetailView.swift */,
+				F012  /* MeView.swift */,
+				F012B /* ManageHabitsView.swift */,
+				F012C /* InsightsView.swift */,
+				F013  /* AddHabitView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TGT1 /* Daypanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = XCB1;
+			buildPhases = (
+				PH01 /* Sources */,
+				PH02 /* Frameworks */,
+				PH03 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Daypanion;
+			productName = Daypanion;
+			productReference = FAPP /* Daypanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PRJ1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					TGT1 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = XCB0;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GRP0;
+			productRefGroup = GRPP /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TGT1 /* Daypanion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PH03 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A014 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PH01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A001  /* DaypanionApp.swift in Sources */,
+				A002  /* Extensions.swift in Sources */,
+				A003  /* DesignSystem.swift in Sources */,
+				A003A /* AppState.swift in Sources */,
+				A003B /* NotificationManager.swift in Sources */,
+				A003C /* WatchSessionManager.swift in Sources */,
+				A004  /* Habit.swift in Sources */,
+				A005  /* HabitStore.swift in Sources */,
+				A006  /* ContentView.swift in Sources */,
+				A007  /* TodayView.swift in Sources */,
+				A008  /* WeekView.swift in Sources */,
+				A009  /* MonthView.swift in Sources */,
+				A010  /* RadialTrackerView.swift in Sources */,
+				A011  /* HabitDetailView.swift in Sources */,
+				A012  /* MeView.swift in Sources */,
+				A012B /* ManageHabitsView.swift in Sources */,
+				A012C /* InsightsView.swift in Sources */,
+				A013  /* AddHabitView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC03 /* Debug (Target) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daypanion.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC04 /* Release (Target) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daypanion.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		XCB0 /* Build configuration list for PBXProject "Daypanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BC01 /* Debug */, BC02 /* Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		XCB1 /* Build configuration list for PBXNativeTarget "Daypanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BC03 /* Debug */, BC04 /* Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = PRJ1 /* Project object */;
+}
